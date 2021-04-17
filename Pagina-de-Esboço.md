@@ -10,4 +10,7 @@
 
 
 > * Esboce uma representação visual (tela de jogo) para cada um desses estados.
+
+
+
 > * Registre toda essa produção na documentação wiki do jogo.
