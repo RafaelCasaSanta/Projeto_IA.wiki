@@ -10,7 +10,15 @@
 
 
 > * Esboce uma representação visual (tela de jogo) para cada um desses estados.
+#### Estado Inicial
 
+<img src = "https://github.com/RafaelCasaSanta/Projeto_IA/blob/main/Sokoban/img/IMAGEM.jpeg">
 
+#### Estado Intermediário
 
-> * Registre toda essa produção na documentação wiki do jogo.
+<img src = "https://github.com/RafaelCasaSanta/Projeto_IA/blob/main/Sokoban/img/intermediario.jpeg">
+
+#### Estado Final
+
+<img src = "https://github.com/RafaelCasaSanta/Projeto_IA/blob/main/Sokoban/img/final.jpeg">
+
