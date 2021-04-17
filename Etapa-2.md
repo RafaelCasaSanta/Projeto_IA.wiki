@@ -1,4 +1,4 @@
-## 2) Ilustre um subconjunto do espaço de estados de seu jogo. Para tal, siga o roteiro:
+## 2. Ilustre um subconjunto do espaço de estados de seu jogo. Para tal, siga o roteiro:
 
 ---
 > Crie outra linguagem, agora para representar ações possíveis para o jogador. Explique em prosa o que representa cada ação, e indique as restrições para aplicação de cada uma.
