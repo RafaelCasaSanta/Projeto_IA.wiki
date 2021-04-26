@@ -14,10 +14,10 @@
 
 > Utilizando grafos, represente o espaço de estados de seu jogo a partir de um estado inicial, indique todas as ações válidas para este primeiro estado, e também para seus filho, mas se restrinja a no máximo 10 vértices para este grafo.
 
-<img src="https://github.com/RafaelCasaSanta/Projeto_IA/blob/main/Sokoban/img/grafo_01.jpeg " width="300">
+<img src="hhttps://github.com/RafaelCasaSanta/Projeto_IA/blob/main/Sokoban/wiki/img/grafo_01.jpeg " width="300">
 
 ---
 
 > Repita a atividade, porém agora partindo de um estado objetivo qualquer, caminhando no sentido inverso das ações.
 
-<img src="https://github.com/RafaelCasaSanta/Projeto_IA/blob/main/Sokoban/img/grafo_02.jpeg" width="300">
+<img src="https://github.com/RafaelCasaSanta/Projeto_IA/blob/main/Sokoban/wiki/img/grafo_02.jpeg" width="300">
