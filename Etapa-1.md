@@ -12,13 +12,13 @@
 > * Esboce uma representação visual (tela de jogo) para cada um desses estados.
 #### Estado Inicial
 
-<img src = "https://github.com/RafaelCasaSanta/Projeto_IA/blob/main/Sokoban/img/IMAGEM.jpeg">
+<img src = "https://github.com/RafaelCasaSanta/Projeto_IA/blob/main/Sokoban/img/estado_inicial.jpeg">
 
 #### Estado Intermediário
 
-<img src = "https://github.com/RafaelCasaSanta/Projeto_IA/blob/main/Sokoban/img/intermediario.jpeg">
+<img src = "https://github.com/RafaelCasaSanta/Projeto_IA/blob/main/Sokoban/img/estado_intermediario.jpeg">
 
 #### Estado Final
 
-<img src = "https://github.com/RafaelCasaSanta/Projeto_IA/blob/main/Sokoban/img/final.jpeg">
+<img src = "https://github.com/RafaelCasaSanta/Projeto_IA/blob/main/Sokoban/img/estado_final.jpeg">
 
